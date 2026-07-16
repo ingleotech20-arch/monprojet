@@ -1,0 +1,537 @@
+*{
+    margin: 0;
+    padding: 0;
+   font-family: 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f2e8cf;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0F172A;
+    padding: 15px 100px;
+}
+h1 {
+    color: #fff;
+    font-size: 45px;
+    padding-right: 15px;
+}
+h1 span {
+    color: #fca311;
+    font-size: 45px;
+}
+ul {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 40px;
+
+}
+ul li {
+    list-style-type: none;
+    padding: 0 20px;
+}
+ul li a {
+    text-decoration: none;
+    color: #fca311;
+    font-size: 22px;
+    transition: 0.5s ease;
+    text-transform: uppercase;
+}
+ul li a:hover {
+    color: #FFF;
+}
+.btn {
+    font-size: 18px;
+    text-decoration: none;
+    padding: 5px 20px;
+    background-color: yellow;
+    color: #fff;
+    border-radius: 5px;
+    transition: 0.5s ease;
+
+}
+.btn:hover {
+    background-color: #234d22;
+    color: #9fb865;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#power{
+    float: left;
+    width: 100%;
+    height: 70px;
+    padding: 0px 5%;
+    line-height: 70px;
+    background: white;
+     box-shadow: 0px 3px 5px 0px rgba(0,0,0,0.3);
+     
+
+}
+.navbar{
+    float: right;
+}
+#logo{
+    float: left;
+    width: 100px;
+    object-fit: cover;
+}
+.navbar a{
+  padding: 0px 5px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+  color: #FFF;
+  text-transform: sentence;
+}
+#inscrit{
+    background: #fca311;
+    color: azure !important;
+    padding: 7px 30px !important;
+    border-radius: 10px;
+   
+}
+.navbar a:hover{
+    color: #fca311;
+}
+#inscrit:hover{
+    background: #0F172A;
+
+}
+.footer{
+    float: left;
+    width: 100%;
+   background-color: black;
+  
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);
+   gap: 50px;
+   padding: 50px 5%;
+
+}
+.footer h2{
+    color: #fca311;
+   margin-bottom: 15px;
+   
+}
+.ro p{
+    color: aliceblue;
+}
+.pied p{
+    color: aliceblue;
+   
+}
+#corp{
+    float: left;
+    width: 100%;
+    background-image: url(./images/img4.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 70px 20%;
+    text-align: center;
+    background-color: rgba(0,0,0,0.6);
+    background-blend-mode: multiply;
+}
+#corp h1{
+    color: #FFF;
+    text-transform: uppercase;
+}
+#corp p{
+    color: azure;
+    font-size: 18px;
+    padding-top: 20px;
+}
+.corp2{
+float: left;
+width: 100%;
+padding: 50px 5%;
+display: grid;
+ grid-template-columns: repeat(2, 1fr);
+   gap: 30px;
+}
+.corp2 img{
+    width: 100%;
+    border-radius: 15px;
+}
+#contact-form{
+    float: left;
+    width: 50%;
+    margin-left: 25%;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    border: 2px solid rgba(0,0,0,0.1);
+    padding: 20px 30px;
+     border-radius: 7px;
+      box-shadow: 1px 3px 4px 1px rgba(0,0,0,0.3);
+}
+#contact-form h2{
+    text-align: center;
+    color: #fca311;
+    font-size: 25pxpx;
+    text-transform: uppercase;
+
+}
+#contact-form p{
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+}
+input{
+    float: left;
+    width: 100%;
+   margin: 10px 0px;
+   padding: 20px 20px;
+   border:1px solid rgba(0,0,0,0.1);
+   border-radius: 7px;
+     box-shadow: 1px 2px 2px 1px rgba(0,0,0,0.2);
+}
+textarea{
+    width: 100%;
+    float: left;
+    margin: 10px 0px;
+    padding: 20px 20px;
+    border-radius: 7px;
+    border:1px solid rgba(0,0,0,0.1);
+     box-shadow: 1px 2px 2px 1px rgba(0,0,0,0.2);
+}
+button{
+    width: 100%;
+    float: left;
+    margin: 10px 0px;
+    padding: 10px 20px;
+    border-radius: 7px;
+    border:1px solid rgba(0,0,0,0.1);
+    background: #fca311;
+    color: #0F172A;
+    font-size: 20px;
+    font-weight: bold;
+     box-shadow: 1px 2px 2px 1px rgba(0,0,0,0.2);
+}
+.blog-content{
+    float: left;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    padding: 50px 5%;
+    
+    
+}
+.blog-content img{
+
+    float: left;
+    width: 100%;
+
+}
+.blog-content span{
+
+    float: left;
+    color: orangered;
+    width: 100%;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.blog-content h2{
+    float: left;
+    width: 100%;
+    font-size: 20px;
+}
+.blog-content a{
+    float: left;
+    background-color: #fca311;
+    color: black;
+    padding: 7px 2px;
+    font-weight: bold;
+    border-radius: 10px;
+    text-decoration: none;
+     margin-top: 10px;
+}
+.blog-content a:hover{
+    cursor: pointer;
+    background: black;
+    color: azure;
+    
+}
+.service-content{
+    float: left;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 40px;
+    padding: 60px 5%;
+    text-align: center;
+}
+.nosserv{
+    border: 1px solid rgba(0,0,0,0.2);
+    border-radius: 10px;
+    padding: 20px;
+    background: rgba(0,0,0,0.1);
+   background-color: #ebebe;
+}
+.nosserv h2{
+    color: #fca311;
+
+}
+.home{
+    float: left;
+    width: 100%;
+    height: 100vh;
+    background-image: url(./images/pexels-anugrahajaylohiya-723240.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-blend-mode: multiply;
+    background-color: rgba(0,0,0,0.8);
+}
+.raymonde{
+    width: 50%;
+    margin-top: 100px;
+    margin-left: 40px;
+  background: rgba(0,0,0,0.1);
+  border-radius: 5px;
+  justify-content: center;
+}
+.raymonde h1{
+    float: left;
+    color: #FFF;
+    text-transform: Sentence;
+    font-family: "Bodoni Moda", serif;
+     font-weight: 900;
+      background: rgba(0,0,0,0.1);
+  border-radius: 5px;
+     
+    
+}
+.raymonde p{
+    float: left;
+    margin-top: 10px;
+    width: 100%;
+    color: white;
+    text-transform: sentence;
+    font-size: 18px;
+    font-family: "Bodoni Moda", serif;
+    line-height: 20px;
+}
+.raymonde a{
+float: left;
+color: #fca311;
+border: 1px solid #0F172A;
+font-size: 15px;
+    font-family: "Bodoni Moda", serif;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    margin-top: 20px;
+}
+.raymonde a:hover{
+    background: #fca311;
+    color: #FFF;
+    cursor: pointer;
+}
+.section-div{
+    float: left;
+    width: 100%;
+    font-family: "Bodoni Moda", serif;
+    text-align: center;
+    color: #fca311;
+    margin-top: 10px;
+    font-weight: 800;
+    font-size: 30px;
+    text-decoration: underline;
+}
+
+
+
+
+
+.contenair{
+    padding: 20px;
+}
+
+.contenair h2{
+    text-align: center;
+    color: black;
+    font-family: decorative, Arial, sans-serif;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+.rectangle{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.carre{
+    width: 200px;
+    text-align: center;
+    border: 1px solid #C0C0C0;
+    border-radius: 15px;
+    padding: 20px;
+    background: #faebd7;
+    transition: 0.5s;
+}
+
+.carre img{
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.carre img:hover,
+.carre:hover{
+    transform: scale(1.05);
+}
+
+
+.fanfan{
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+    color: black;
+    background-color: #faebd7;
+    margin-top: 30px;
+    border-radius: 7px;
+}
+
+.nandy{
+    flex: 2;
+}
+
+.nandy h2{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.nandy p{
+    line-height: 1.6;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.nandy a{
+   color: #824807;
+   font-weight: bold;
+}
+
+.aside{
+    flex: 1;
+    border-left: 1.5px solid black;
+    color: black;
+    padding-left: 20px;
+}
+
+.aside h3{
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.aside div{
+    padding: 15px 10px;
+    border-bottom: 1.5px solid black;
+    cursor: pointer;
+    color: rgb(3, 3, 58);
+    font-weight: bold;
+}
+
+.aside div:hover{
+    color: #fca311;
+}
+
+.galerie{
+    padding: 20px;
+}
+
+.galerie h2{
+    text-align: center;
+    color: black;
+    margin-bottom: 20px;
+}
+
+.galerie-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 7px;
+}
+
+.galerie-grid img{
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 7px;
+}
